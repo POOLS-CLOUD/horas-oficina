@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
-    "Horario de cada sitio (días y horas): calcula las horas previstas de la semana",
-    "Horas libres (reuniones u otros sitios): se restan del horario",
-    "Hoy e Historial: horas estadas de las previstas y el porcentaje; cada día del horario con ✓ o ✗"
+    "Menos batería: sin GPS si estás en la Wi-Fi de un sitio",
+    "Primero la ubicación de la red (sin GPS); el GPS solo cerca del borde de un sitio o si la posición no es buena",
+    "Lejos de todos tus sitios (más de 3 km) y sin estancia: una comprobación por hora en vez de cada 15 min"
   ]
 }
