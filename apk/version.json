@@ -1,10 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
-    "Menos batería: sin GPS si estás en la Wi-Fi de un sitio",
-    "Primero la ubicación de la red (sin GPS); el GPS solo cerca del borde de un sitio o si la posición no es buena",
-    "Lejos de todos tus sitios (más de 3 km) y sin estancia: una comprobación por hora en vez de cada 15 min"
+    "Sitio con Wi-Fi: si se va la Wi-Fi, comprueba con el GPS 4 veces (una cada 15 min) antes de dar la salida; si te ve allí, sigue con el GPS hasta que vuelva la Wi-Fi",
+    "La salida se apunta a la última hora en que se te vio en el sitio"
   ]
 }
