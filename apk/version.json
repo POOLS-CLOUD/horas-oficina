@@ -1,10 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
-    "Si llegas en coche y entra por la Wi-Fi o el GPS, cuenta desde que se desconectó el Bluetooth del coche (más los minutos andando)",
-    "Ya no pone «Aparcado a las…» cuando la estancia la abre el GPS o la Wi-Fi",
-    "«Corregir hora» en la estancia en curso"
+    "Arriba a la derecha, la versión; si hay una nueva, el botón «Actualizar»"
   ]
 }
