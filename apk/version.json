@@ -1,9 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
-    "Al entrar o salir por GPS vuelve a comprobar a los 5 minutos (antes esperaba hasta 15)",
-    "En «Comprobaciones» se ve la Wi-Fi guardada en el sitio"
+    "Si llegas en coche y entra por la Wi-Fi o el GPS, cuenta desde que se desconectó el Bluetooth del coche (más los minutos andando)",
+    "Ya no pone «Aparcado a las…» cuando la estancia la abre el GPS o la Wi-Fi",
+    "«Corregir hora» en la estancia en curso"
   ]
 }
