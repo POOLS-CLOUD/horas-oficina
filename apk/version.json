@@ -1,8 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
-    "Arriba a la derecha, la versión; si hay una nueva, el botón «Actualizar»"
+    "Horario de cada sitio (días y horas): calcula las horas previstas de la semana",
+    "Horas libres (reuniones u otros sitios): se restan del horario",
+    "Hoy e Historial: horas estadas de las previstas y el porcentaje; cada día del horario con ✓ o ✗"
   ]
 }
