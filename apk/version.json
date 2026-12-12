@@ -1,9 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://pools-cloud.github.io/horas-oficina/apk/HorasOficina.apk",
   "cambios": [
     "El mapa de los sitios ya se ve (en la 1.0 salía en blanco)",
+    "Si falta el permiso de ubicación o está apagada, avisa con un botón que lleva al ajuste del móvil",
     "La app se actualiza sola desde internet (y botón «Buscar actualización» en Ajustes)"
   ]
 }
